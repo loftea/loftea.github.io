@@ -1,6 +1,6 @@
 """English personal homepage content, aligned with the current CV."""
 
-UPDATED = '2026-10-12'
+UPDATED = '2026-10-23'
 
 EMAIL_DISPLAY = 'hgzhou2003 at outlook.com'
 
@@ -75,15 +75,7 @@ PAPERS = [{'title': 'Dimension-Free Approximate Tensorization of Quantum Hyperco
   'arxiv': '2506.13585',
   'category': 'technical-reports'}]
 
-PROJECTS = [{'title': 'Japanese Study Studio',
-  'url': 'https://github.com/loftea/jp-study-site',
-  'date': 'Sep. 2026',
-  'role': 'Personal Project · Python / JavaScript',
-  'text': 'Developed a local AI Japanese learning site in Python and JavaScript, integrating Codex CLI and '
-          'Anki’s native review scheduling through AnkiConnect. Implemented interactive tutoring, persistent '
-          'cross-session memory, and structured storage for learning records, textbooks, and supplementary '
-          'reading materials.'},
- {'title': 'Every Letter',
+PROJECTS = [{'title': 'Every Letter',
   'url': 'https://store.steampowered.com/app/2379720/Every_Letter/',
   'role': 'Chinese Translator',
   'text': 'Translated all game text into Simplified Chinese for this narrative game about writing '
