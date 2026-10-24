@@ -102,6 +102,8 @@ def render(lang=1):
     }
     sections = []
     for key, title in SECTIONS:
+        if not content[key]:
+            continue
         heading = f'{icon(key, "section-icon")}{tr(title)}'
         if key == 'publications':
             heading = f'<span class="section-title-text">{heading}</span><span class="author-note">(Paper authors are listed alphabetically by surname.)</span>'

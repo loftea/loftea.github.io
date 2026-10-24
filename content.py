@@ -1,6 +1,6 @@
 """English personal homepage content, aligned with the current CV."""
 
-UPDATED = '2026-10-23'
+UPDATED = '2026-10-24'
 
 EMAIL_DISPLAY = 'hgzhou2003 at outlook.com'
 
@@ -75,11 +75,7 @@ PAPERS = [{'title': 'Dimension-Free Approximate Tensorization of Quantum Hyperco
   'arxiv': '2506.13585',
   'category': 'technical-reports'}]
 
-PROJECTS = [{'title': 'Every Letter',
-  'url': 'https://store.steampowered.com/app/2379720/Every_Letter/',
-  'role': 'Chinese Translator',
-  'text': 'Translated all game text into Simplified Chinese for this narrative game about writing '
-          'letters on behalf of others.'}]
+PROJECTS = []
 
 AWARDS = [{'title': 'Outstanding Graduate Student', 'organization': 'Nanjing University', 'date': 'Dec. 2025'},
  {'title': 'President’s Scholarship', 'organization': 'Nanjing University', 'date': 'Oct. 2023'},
