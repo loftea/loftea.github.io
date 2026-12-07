@@ -1,6 +1,6 @@
 """English personal homepage content, aligned with the current CV."""
 
-UPDATED = '2026-10-24'
+UPDATED = '2026-12-07'
 
 EMAIL_DISPLAY = 'hgzhou2003 at outlook.com'
 
@@ -34,8 +34,6 @@ INTRO = [
     'news coverage</a>).',
     'Outside of research, I enjoy photography and learning languages. I am currently learning '
     'Japanese and French. Thanks to AI, I never run out of ways to learn and practice! '
-    'I have written a reusable AI-agent skill for building a Japanese learning website, '
-    'available in my <a href="https://github.com/loftea/jp-study-site">Japanese Study Studio project</a>. '
     'I also provided the complete Simplified Chinese translation for '
     '<a href="https://store.steampowered.com/app/2379720/Every_Letter/">Every Letter</a>, '
     'a narrative game about writing letters on behalf of others.',
@@ -64,7 +62,7 @@ PAPERS = [{'title': 'Dimension-Free Approximate Tensorization of Quantum Hyperco
   'category': 'manuscripts'},
  {'title': 'A Dichotomy for MIP* in the Presence of Unital Noise',
   'authors': ['Yangjing Dong', 'Zhenyu Jiang', 'Minglong Qin', 'Penghui Yao', 'Haigang Zhou'],
-  'status': 'QIP 2027 (under review)',
+  'status': 'STOC 2027 (under review)',
   'year': 2026,
   'arxiv': '2609.39318',
   'category': 'manuscripts'},
